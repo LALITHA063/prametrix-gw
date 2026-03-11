@@ -1,9 +1,9 @@
-# Parametrix
+# GigShield AI
 
-Parametrix is an **AI-powered parametric insurance platform designed for gig workers**.
+GigShield AI is an **AI-powered parametric insurance platform designed for gig workers**.
 It protects delivery partners from **income loss caused by external disruptions** such as heavy rain, extreme heat, pollution, floods, or city curfews.
 
-Unlike traditional insurance systems that require manual claim filing and long verification processes, **Parametrix uses real-time environmental data and predefined triggers to automatically provide compensation**. When a disruption occurs in a worker’s delivery zone, the system instantly verifies the event and releases payouts through digital payment methods.
+Unlike traditional insurance systems that require manual claim filing and long verification processes, **GigShield AI uses real-time environmental data and predefined triggers to automatically provide compensation**. When a disruption occurs in a worker’s delivery zone, the system instantly verifies the event and releases payouts through digital payment methods.
 
 ---
 
@@ -32,7 +32,7 @@ Gig workers such as delivery partners from platforms like **Swiggy, Zomato, Amaz
 
 # Proposed Solution
 
-Parametrix introduces **AI-powered parametric insurance** where compensation is automatically triggered when predefined environmental conditions occur.
+GigShield AI introduces **AI-powered parametric insurance** where compensation is automatically triggered when predefined environmental conditions occur.
 
 The platform uses **real-time weather, pollution, and city disruption data** to detect risks and automatically release payouts to affected workers without requiring manual claim requests.
 
@@ -50,7 +50,7 @@ The platform uses **real-time weather, pollution, and city disruption data** to 
 
 ---
 
-# How Parametrix Works
+# How GigShield AI Works
 
 1. Gig workers register on the platform and provide basic details such as delivery platform and work zone.
 2. The system performs **AI-based risk analysis** using environmental and location data.
@@ -150,7 +150,7 @@ Payments:
 
 ---
 
-# Advantages of Parametrix
+# Advantages of GigShield AI
 
 * Instant insurance payouts
 * Automated claim verification
@@ -181,7 +181,7 @@ Payments:
 
 # Project Goal
 
-The goal of Parametrix is to **provide financial stability and protection for gig workers by using AI and real-time data to automate insurance processes and ensure fast compensation during disruptions.**
+The goal of GigShield AI is to **provide financial stability and protection for gig workers by using AI and real-time data to automate insurance processes and ensure fast compensation during disruptions.**
 
 ---
 
