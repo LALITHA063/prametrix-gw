@@ -64,10 +64,8 @@ The platform uses **real-time weather, pollution, and city disruption data** to 
 # Parametric Triggers Used
 
 * Heavy rainfall exceeding threshold
-* Air Quality Index (AQI) above safe level
 * City curfew announcements
 * Flood alerts
-* Extreme heat warnings
 
 ---
 
